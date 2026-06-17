@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Société britannique contemporaine — CPGE Anglais</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#f5f2eb;--bg2:#edeae0;--ink:#1a1814;--ink2:#4a4640;--ink3:#8a8480;--accent:#c8411a;--accent2:#e8631e;--gold:#b8890a;--green:#2a7a4a;--blue:#1a4a8a;--purple:#6a3a8a;--teal:#1a7a6a;--orange:#c87010;--card:#faf8f4;--border:#d8d4ca}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--ink);min-height:100vh;line-height:1.65}
+  nav{background:var(--ink);padding:0 1.5rem;display:flex;align-items:center;gap:1.5rem;height:52px;position:sticky;top:0;z-index:100;box-shadow:0 2px 12px rgba(0,0,0,.3)}
+  nav .logo{font-family:'DM Serif Display',serif;font-size:1rem;color:var(--accent2);white-space:nowrap}
+  nav .nav-links{display:flex;gap:0;overflow-x:auto;scrollbar-width:none}
+  nav a.nav-link{color:#c8c4bc;text-decoration:none;font-size:.72rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:0 .75rem;height:52px;display:flex;align-items:center;border-bottom:2px solid transparent;transition:all .2s;white-space:nowrap}
+  nav a.nav-link:hover{color:#fff;border-bottom-color:var(--accent2)}
+  nav a.nav-link.active{color:var(--accent2);border-bottom-color:var(--accent2)}
+  .hero{background:var(--ink);color:#f5f2eb;padding:3.5rem 2rem 2.5rem;text-align:center;position:relative;overflow:hidden}
+  .hero::before{content:'';position:absolute;inset:0;background:repeating-linear-gradient(45deg,transparent,transparent 40px,rgba(200,65,26,.04) 40px,rgba(200,65,26,.04) 41px)}
+  .hero h1{font-family:'DM Serif Display',serif;font-size:clamp(1.8rem,4.5vw,3rem);margin-bottom:.4rem;position:relative}
+  .hero h1 em{font-style:italic;color:var(--accent2)}
+  .hero .sub{color:#a8a49c;font-size:.9rem;max-width:640px;margin:.5rem auto 0;position:relative}
+  .hero .tag{display:inline-block;background:var(--accent);color:#fff;font-size:.68rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:.2rem .65rem;border-radius:2px;margin-bottom:.8rem;position:relative}
+  .container{max-width:980px;margin:0 auto;padding:2rem 1.5rem 4rem}
+  .module-tabs{display:flex;gap:.4rem;margin-bottom:2rem;flex-wrap:wrap}
+  .module-tab{padding:.45rem 1rem;border:2px solid var(--border);background:var(--card);border-radius:4px;font-size:.78rem;font-weight:700;cursor:pointer;color:var(--ink2);transition:all .2s}
+  .module-tab:hover{border-color:var(--accent);color:var(--accent)}
+  .module-tab.active{background:var(--accent);border-color:var(--accent);color:#fff}
+  .module-panel{display:none}
+  .module-panel.active{display:block;animation:fadeIn .3s ease}
+  @keyframes fadeIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+  .section-header{margin-bottom:1.4rem}
+  .section-header .eyebrow{font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:.25rem}
+  .section-header h2{font-family:'DM Serif Display',serif;font-size:1.7rem;line-height:1.2}
+  .section-header p{color:var(--ink2);margin-top:.4rem;font-size:.9rem}
+  h3.sub-title{font-family:'DM Serif Display',serif;font-size:1.1rem;margin:1.4rem 0 .7rem;color:var(--blue)}
+
+  .inst-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:.9rem;margin:1.2rem 0 1.8rem}
+  .inst-card{background:var(--card);border:1px solid var(--border);border-radius:8px;overflow:hidden}
+  .inst-card .ic-head{padding:.7rem 1rem;color:#fff;font-size:.82rem;font-weight:700;letter-spacing:.03em}
+  .inst-card .ic-title{font-family:'DM Serif Display',serif;font-size:.95rem;color:#fff;margin-top:.1rem}
+  .inst-card .ic-body{padding:.9rem 1rem;font-size:.84rem;color:var(--ink2);line-height:1.65}
+  .inst-card .ic-body strong{color:var(--ink);font-weight:600}
+  .inst-card .ic-vocab{margin-top:.6rem;padding:.5rem .7rem;background:var(--bg2);border-radius:4px;font-size:.79rem;font-style:italic;color:var(--ink3);line-height:1.6}
+
+  .vocab-table{width:100%;border-collapse:collapse;margin:1rem 0 1.8rem;font-size:.83rem}
+  .vocab-table th{padding:.6rem .9rem;text-align:left;font-size:.7rem;letter-spacing:.07em;text-transform:uppercase;font-weight:700;background:var(--blue);color:#fff}
+  .vocab-table td{padding:.72rem .9rem;border-bottom:1px solid var(--border);vertical-align:top}
+  .vocab-table tr:last-child td{border-bottom:none}
+  .vocab-table td:nth-child(1){font-family:'JetBrains Mono',monospace;font-size:.8rem;font-weight:700;color:var(--blue);background:#eef4ff;width:27%}
+  .vocab-table td:nth-child(2){font-size:.82rem;color:var(--green);background:#f0fff8;font-weight:600;width:25%}
+  .vocab-table td:nth-child(3){background:var(--bg2);font-style:italic;color:var(--ink3);font-size:.82rem;width:48%;line-height:1.5}
+  .vocab-table tr:nth-child(even) td:nth-child(3){background:var(--card)}
+
+  .stat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:.8rem;margin:1rem 0 1.6rem}
+  .stat-card{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:1rem 1.1rem;text-align:center}
+  .stat-card .sc-num{font-family:'DM Serif Display',serif;font-size:1.9rem;color:var(--blue);line-height:1.1}
+  .stat-card .sc-label{font-size:.77rem;color:var(--ink3);margin-top:.25rem;line-height:1.4}
+
+  .tip-box{background:#fffbf0;border:1px solid #e8d080;border-left:4px solid var(--gold);border-radius:6px;padding:.9rem 1.2rem;margin:.9rem 0 1.4rem;font-size:.87rem;color:#5a4a10;display:flex;gap:.6rem;align-items:flex-start}
+  .warn-box{background:#fff5f0;border:1px solid #f0b090;border-left:4px solid var(--accent);border-radius:6px;padding:.9rem 1.2rem;margin:.9rem 0 1.4rem;font-size:.87rem;color:#5a2010;display:flex;gap:.6rem}
+  .tip-icon{font-size:1rem;flex-shrink:0;margin-top:.1rem}
+  .divider{border:none;border-top:2px solid var(--border);margin:2rem 0}
+
+  .exercise-block{background:var(--card);border:1px solid var(--border);border-radius:8px;overflow:hidden;margin-bottom:1.8rem}
+  .exercise-header{background:var(--bg2);border-bottom:1px solid var(--border);padding:.8rem 1.3rem;display:flex;align-items:center;gap:.7rem}
+  .exercise-header .step-badge{background:var(--blue);color:#fff;font-size:.65rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:.2rem .6rem;border-radius:3px}
+  .exercise-header h4{font-size:.88rem;font-weight:700}
+  .exercise-body{padding:1.3rem}
+  .quiz-item{margin-bottom:1.3rem;padding-bottom:1.3rem;border-bottom:1px solid var(--border)}
+  .quiz-item:last-child{margin-bottom:0;padding-bottom:0;border-bottom:none}
+  .quiz-item .q-num{font-size:.7rem;font-weight:700;letter-spacing:.08em;color:var(--accent);text-transform:uppercase;margin-bottom:.25rem}
+  .quiz-item .q-text{font-size:.9rem;color:var(--ink);margin-bottom:.45rem;line-height:1.5}
+  .mcq-options{display:flex;flex-direction:column;gap:.35rem;margin-bottom:.45rem}
+  .mcq-opt{display:flex;align-items:flex-start;gap:.55rem;padding:.45rem .85rem;border:2px solid var(--border);border-radius:4px;cursor:pointer;transition:all .2s;font-size:.86rem;color:var(--ink2);background:var(--bg);line-height:1.4}
+  .mcq-opt:hover{border-color:var(--accent);color:var(--ink);background:#fff}
+  .mcq-opt.selected{border-color:var(--accent);background:#fff5f2;color:var(--accent)}
+  .mcq-opt.correct{border-color:var(--green);background:#f0fff4;color:var(--green)}
+  .mcq-opt.incorrect{border-color:#c0392b;background:#fff5f5;color:#c0392b}
+  .feedback{margin-top:.4rem;font-size:.8rem;padding:.35rem .75rem;border-radius:4px;display:none}
+  .feedback.show{display:block}
+  .feedback.ok{background:#f0fff4;color:#2a7a4a;border-left:3px solid var(--green)}
+  .feedback.ko{background:#fff5f5;color:#c0392b;border-left:3px solid #c0392b}
+  .feedback .al{font-weight:700}
+  .btn{display:inline-flex;align-items:center;gap:.35rem;padding:.5rem 1.2rem;border-radius:4px;font-size:.82rem;font-weight:700;cursor:pointer;border:none;transition:all .2s}
+  .btn-primary{background:var(--accent);color:#fff}.btn-primary:hover{background:var(--accent2)}
+  .btn-ghost{background:transparent;border:2px solid var(--border);color:var(--ink2)}.btn-ghost:hover{border-color:var(--ink2);color:var(--ink)}
+  .btn-group{display:flex;gap:.5rem;margin-top:.9rem;flex-wrap:wrap}
+  .score-block{text-align:center;padding:1.3rem;border-top:1px solid var(--border);display:none}
+  .score-block.show{display:block}
+  .score-number{font-family:'DM Serif Display',serif;font-size:2.8rem;color:var(--accent);line-height:1}
+  .score-label{font-size:.82rem;color:var(--ink3);margin-top:.25rem}
+  .score-msg{font-size:.9rem;font-weight:700;margin-top:.4rem}
+  .module-nav{display:flex;justify-content:space-between;margin-top:2rem;gap:1rem}
+</style>
+</head>
+<body>
+<nav>
+  <div class="logo">CPGE — Société britannique</div>
+  <div class="nav-links">
+    <a href="#" class="nav-link active" onclick="showMod('classes',this)">① Classes sociales</a>
+    <a href="#" class="nav-link" onclick="showMod('immigration',this)">② Immigration</a>
+    <a href="#" class="nav-link" onclick="showMod('nhs',this)">③ NHS & État-providence</a>
+    <a href="#" class="nav-link" onclick="showMod('medias',this)">④ Médias & culture</a>
+  </div>
+</nav>
+
+<div class="hero">
+  <div class="tag">Civilisation britannique — Société contemporaine</div>
+  <h1>Société <em>britannique</em> contemporaine</h1>
+  <p class="sub">Classes sociales · Immigration · NHS & État-providence · Médias & culture populaire</p>
+</div>
+
+<div class="container">
+<div class="module-tabs">
+  <button class="module-tab active" onclick="showMod('classes',this)">① Classes sociales & mobilité</button>
+  <button class="module-tab" onclick="showMod('immigration',this)">② Immigration & multiculturalisme</button>
+  <button class="module-tab" onclick="showMod('nhs',this)">③ NHS & État-providence</button>
+  <button class="module-tab" onclick="showMod('medias',this)">④ Médias & culture populaire</button>
+</div>
+
+<!-- ═══ MODULE 1 — CLASSES SOCIALES ══════════════════════ -->
+<div id="mod-classes" class="module-panel active">
+  <div class="section-header">
+    <div class="eyebrow">Module 1 — Stratification sociale</div>
+    <h2>Classes sociales et mobilité au Royaume-Uni</h2>
+    <p>La société britannique reste l'une des plus marquées par les classes sociales parmi les démocraties occidentales. Accent, école, quartier, profession — la classe imprègne chaque dimension de la vie sociale.</p>
+  </div>
+
+  <div class="stat-grid">
+    <div class="stat-card"><div class="sc-num">7%</div><div class="sc-label">des élèves scolarisés dans le privé — mais 65% des juges et 57% des médecins en sont issus</div></div>
+    <div class="stat-card"><div class="sc-num">£3,5M</div><div class="sc-label">fortune médiane du 1% le plus riche — contre £15 000 pour les 10% les plus pauvres</div></div>
+    <div class="stat-card"><div class="sc-num">1%</div><div class="sc-label">des Britanniques possèdent plus de 20% de la richesse nationale</div></div>
+    <div class="stat-card"><div class="sc-num">Eton</div><div class="sc-label">a produit 20 des 56 Premiers ministres britanniques</div></div>
+  </div>
+
+  <h3 class="sub-title">La structure des classes — d'hier à aujourd'hui</h3>
+  <div class="inst-grid">
+    <div class="inst-card">
+      <div class="ic-head" style="background:var(--blue)">Upper class<div class="ic-title">L'aristocratie & la grande bourgeoisie</div></div>
+      <div class="ic-body">
+        Ancienne noblesse terrienne, grandes familles et nouveaux ultra-riches. <strong>Public schools</strong> (Eton, Harrow, Westminster) et universités d'Oxford et Cambridge (<em>Oxbridge</em>). L'accent <em>Received Pronunciation</em> (RP) comme marqueur social.<br><br>
+        La <strong>House of Lords</strong> compte encore 92 pairs héréditaires — vestige aristocratique unique en Europe.
+        <div class="ic-vocab">upper class · aristocracy · old money · public school · Oxbridge · Received Pronunciation · hereditary peer · House of Lords</div>
+      </div>
+    </div>
+    <div class="inst-card">
+      <div class="ic-head" style="background:var(--green)">Middle class<div class="ic-title">La classe moyenne — fragmentée</div></div>
+      <div class="ic-body">
+        La classe moyenne britannique est très hétérogène. On distingue l'<strong>upper middle class</strong> (professions libérales, cadres supérieurs, souvent issus du privé) et la <strong>lower middle class</strong> (employés qualifiés, enseignants, petits commerçants).<br><br>
+        La propriété immobilière est un marqueur central de la classe moyenne — mais la crise du logement l'a rendue de moins en moins accessible.
+        <div class="ic-vocab">middle class · professional class · white-collar · home ownership · grammar school · social mobility · meritocracy</div>
+      </div>
+    </div>
+    <div class="inst-card">
+      <div class="ic-head" style="background:var(--accent)">Working class<div class="ic-title">La classe ouvrière — en mutation</div></div>
+      <div class="ic-body">
+        Traditionnellement liée à l'industrie et aux syndicats. La désindustrialisation des années Thatcher a profondément transformé la classe ouvrière britannique — destruction des communautés minières et sidérurgiques du Nord.<br><br>
+        La <em>working class</em> contemporaine est souvent employée dans les services, la logistique, la restauration. Le vote Brexit de 2016 a révélé sa fracture avec le Labour.
+        <div class="ic-vocab">working class · blue-collar · deindustrialisation · trade union · council estate · benefits · food bank · precariat</div>
+      </div>
+    </div>
+    <div class="inst-card">
+      <div class="ic-head" style="background:var(--purple)">Mobilité sociale<div class="ic-title">Le mythe méritocratique</div></div>
+      <div class="ic-body">
+        Le Royaume-Uni a l'une des mobilités sociales les plus faibles de l'OCDE. Le <strong>Social Mobility Commission</strong> publie chaque année un rapport alarmant sur le sujet. L'origine sociale reste le meilleur prédicteur du destin social.<br><br>
+        Débat sur la <strong>grammar school</strong> — écoles sélectives publiques qui permettaient théoriquement la méritocratie. Thatcher les avait supprimées ; May voulait les rétablir.
+        <div class="ic-vocab">social mobility · meritocracy · grammar school · glass ceiling · privilege · class ceiling · postcode lottery</div>
+      </div>
+    </div>
+    <div class="inst-card">
+      <div class="ic-head" style="background:var(--orange)">Inégalités contemporaines<div class="ic-title">Crise du coût de la vie</div></div>
+      <div class="ic-body">
+        La <strong>crise du coût de la vie</strong> (<em>cost of living crisis</em>, 2022-2024) a révélé la profondeur des inégalités : <em>food banks</em>, <em>fuel poverty</em>, travailleurs pauvres (<em>working poor</em>). Les <strong>zero-hours contracts</strong> ont précarisé de nombreux travailleurs peu qualifiés.<br><br>
+        Le <em>North-South divide</em> reste structurant : le PIB par habitant à Londres est presque double de celui du Nord-Est.
+        <div class="ic-vocab">cost of living crisis · food bank · fuel poverty · zero-hours contract · working poor · North-South divide · levelling up · austerity</div>
+      </div>
+    </div>
+    <div class="inst-card">
+      <div class="ic-head" style="background:var(--teal)">L'école & la reproduction sociale<div class="ic-title">Private vs State</div></div>
+      <div class="ic-body">
+        <strong>7%</strong> des élèves fréquentent des <em>independent schools</em> (dont les <em>public schools</em>) — mais ils représentent une part démesurée des élites. Oxford et Cambridge recrutent encore massivement dans ces établissements.<br><br>
+        Le débat sur les <strong>charitable status</strong> des écoles privées — exonérations fiscales contestées par le Labour de Starmer, qui a supprimé l'exonération de TVA en 2025.
+        <div class="ic-vocab">independent school · public school · state school · Oxbridge · charitable status · VAT exemption · selective education</div>
+      </div>
+    </div>
+  </div>
+
+  <table class="vocab-table">
+    <tr><th>Terme anglais</th><th>Traduction</th><th>Contexte / nuance</th></tr>
+    <tr><td>public school</td><td>école privée d'élite</td><td><em>Paradoxalement, "public school" désigne en anglais britannique les grandes écoles privées (Eton, Harrow). À ne pas confondre avec "state school" (école publique).</em></td></tr>
+    <tr><td>Oxbridge</td><td>Oxford et Cambridge</td><td><em>Le terme désigne conjointement les deux universités les plus prestigieuses et leur emprise sur les élites britanniques.</em></td></tr>
+    <tr><td>the class ceiling</td><td>le plafond de classe</td><td><em>Par analogie avec le "glass ceiling" (plafond de verre), désigne les barrières invisibles liées à la classe sociale.</em></td></tr>
+    <tr><td>postcode lottery</td><td>loterie du code postal</td><td><em>Le fait que la qualité des services publics (écoles, NHS) varie énormément selon le lieu de résidence.</em></td></tr>
+    <tr><td>zero-hours contract</td><td>contrat zéro heure</td><td><em>Contrat qui ne garantit aucun minimum d'heures — très répandu dans la restauration, le nettoyage, la livraison.</em></td></tr>
+    <tr><td>council estate</td><td>cité HLM / logement social</td><td><em>Les council estates sont souvent associées à la pauvreté et à l'exclusion, bien que certaines aient été vendues à leurs locataires (Right to Buy — Thatcher).</em></td></tr>
+    <tr><td>levelling up</td><td>rééquilibrage territorial</td><td><em>Slogan de Boris Johnson pour réduire les inégalités Nord/Sud — largement critiqué comme insuffisant.</em></td></tr>
+    <tr><td>the precariat</td><td>le précariat</td><td><em>Classe sociale émergente — travailleurs dans une précarité chronique, sans protection sociale stable. Concept du sociologue Guy Standing.</em></td></tr>
+  </table>
+
+  <div class="tip-box">
+    <span class="tip-icon">💡</span>
+    <div><strong>Pour l'essai :</strong> la mobilité sociale britannique est l'une des plus faibles de l'OCDE. L'origine sociale reste le meilleur prédicteur du destin. Les 7% scolarisés dans le privé représentent 65% des juges, 57% des médecins, 51% des journalistes de presse nationale. Ce n'est pas de la méritocratie — c'est de la reproduction sociale.</div>
+  </div>
+
+  <hr class="divider">
+  <div class="exercise-block">
+    <div class="exercise-header"><span class="step-badge">QCM</span><h4>Classes sociales et mobilité — mémorisation et compréhension</h4></div>
+    <div class="exercise-body">
+      <div id="ex-classes"></div>
+      <div class="btn-group"><button class="btn btn-primary" onclick="checkEx('classes')">Vérifier</button><button class="btn btn-ghost" onclick="resetEx('classes')">Recommencer</button></div>
+      <div class="score-block" id="score-classes"></div>
+    </div>
+  </div>
+  <div class="module-nav"><span></span><button class="btn btn-primary" onclick="showMod('immigration',document.querySelectorAll('.module-tab')[1])">Suivant : Immigration →</button></div>
+</div>
+
+<!-- ═══ MODULE 2 — IMMIGRATION ════════════════════════════ -->
+<div id="mod-immigration" class="module-panel">
+  <div class="section-header">
+    <div class="eyebrow">Module 2 — Société multiculturelle</div>
+    <h2>Immigration et multiculturalisme au Royaume-Uni</h2>
+    <p>Le Royaume-Uni est une société profondément multiculturelle, façonnée par plusieurs vagues d'immigration depuis 1945. C'est aussi l'une des questions les plus politiquement clivantes.</p>
+  </div>
+
+  <div class="stat-grid">
+    <div class="stat-card"><div class="sc-num">17%</div><div class="sc-label">de la population britannique née à l'étranger (2021)</div></div>
+    <div class="stat-card"><div class="sc-num">745 000</div><div class="sc-label">immigrés nets arrivés au RU en 2022 — record historique</div></div>
+    <div class="stat-card"><div class="sc-num">1948</div><div class="sc-label">Windrush — premier bateau de migrants caribéens invités à s'installer au RU</div></div>
+    <div class="stat-card"><div class="sc-num">14%</div><div class="sc-label">de la population britannique s'identifie comme non-blanche (recensement 2021)</div></div>
+  </div>
+
+  <h3 class="sub-title">Les grandes vagues d'immigration</h3>
+  <div class="inst-grid">
+    <div class="inst-card">
+      <div class="ic-head" style="background:var(--blue)">1948–1971<div class="ic-title">La génération Windrush</div></div>
+      <div class="ic-body">
+        Le <em>British Nationality Act</em> de 1948 accordait la citoyenneté à tous les ressortissants du Commonwealth. Des centaines de milliers de Caribéens, Indiens et Pakistanais ont répondu à l'appel pour reconstruire le Royaume-Uni d'après-guerre.<br><br>
+        <strong>Windrush Scandal</strong> (2018) : le gouvernement a découvert avoir illégalement menacé d'expulsion ou expulsé des citoyens britanniques de la Windrush Generation.
+        <div class="ic-vocab">Windrush Generation · Commonwealth · British Nationality Act · Windrush Scandal · Home Office · hostile environment</div>
+      </div>
+    </div>
+    <div class="inst-card">
+      <div class="ic-head" style="background:var(--green)">2004–2016<div class="ic-title">L'immigration européenne</div></div>
+      <div class="ic-body">
+        L'élargissement de l'UE à l'Est (2004) — Pologne, Roumanie, Bulgarie — a conduit à une immigration intra-européenne massive. Le RU, avec l'Irlande et la Suède, a immédiatement ouvert ses frontières aux nouveaux membres.<br><br>
+        Ce phénomène a été l'un des principaux facteurs du vote Leave en 2016. Depuis le Brexit (2021), la libre circulation est terminée.
+        <div class="ic-vocab">freedom of movement · Eastern enlargement · EU migration · Brexit · net migration · points-based system</div>
+      </div>
+    </div>
+    <div class="inst-card">
+      <div class="ic-head" style="background:var(--accent)">2021–présent<div class="ic-title">Post-Brexit : record d'immigration non-UE</div></div>
+      <div class="ic-body">
+        Paradoxe post-Brexit : l'immigration a atteint des niveaux record depuis 2021 — mais provenant désormais de pays tiers (Inde, Nigeria, Zimbabwe) via le nouveau système par points.<br><br>
+        La question des <strong>small boats</strong> — traversées clandestines de la Manche — est devenue un enjeu politique central. Projet Rwanda (2023-2024) de Sunak pour externaliser l'asile, finalement abandonné.
+        <div class="ic-vocab">small boats · Channel crossings · asylum seeker · Rwanda scheme · points-based system · illegal migration · people smuggling</div>
+      </div>
+    </div>
+    <div class="inst-card">
+      <div class="ic-head" style="background:var(--purple)">Le multiculturalisme<div class="ic-title">Succès et limites</div></div>
+      <div class="ic-body">
+        Le modèle multiculturel britannique — <em>"celebrate diversity"</em> — a produit une société urbaine extraordinairement diverse. Londres est l'une des villes les plus cosmopolites au monde.<br><br>
+        Mais le modèle est contesté. Cameron (2011) a déclaré le multiculturalisme un <strong>"échec"</strong>. Les émeutes de l'été 2024 (Southport, puis dans tout le RU) ont révélé des tensions profondes, amplifiées par la désinformation en ligne.
+        <div class="ic-vocab">multiculturalism · integration · assimilation · community cohesion · Islamophobia · Prevent strategy · riots 2024 · hate crime</div>
+      </div>
+    </div>
+  </div>
+
+  <table class="vocab-table">
+    <tr><th>Terme anglais</th><th>Traduction</th><th>Contexte / nuance</th></tr>
+    <tr><td>net migration</td><td>solde migratoire net</td><td><em>Immigrations moins émigrations. Record de 745 000 en 2022 — chiffre utilisé politiquement par les deux camps.</em></td></tr>
+    <tr><td>hostile environment</td><td>environnement hostile</td><td><em>Politique du Home Office (Theresa May) visant à rendre la vie des sans-papiers suffisamment difficile pour qu'ils partent — à l'origine du Windrush Scandal.</em></td></tr>
+    <tr><td>asylum seeker</td><td>demandeur d'asile</td><td><em>À distinguer de "refugee" (réfugié — statut reconnu) et de "economic migrant" (migrant économique).</em></td></tr>
+    <tr><td>small boats</td><td>petites embarcations</td><td><em>Traversées clandestines de la Manche — environ 45 000 personnes en 2022. Enjeu central du débat politique.</em></td></tr>
+    <tr><td>community cohesion</td><td>cohésion communautaire</td><td><em>Politique publique visant à améliorer les relations entre communautés — souvent critiquée comme insuffisante.</em></td></tr>
+    <tr><td>the Prevent strategy</td><td>la stratégie Prevent</td><td><em>Programme gouvernemental de prévention de la radicalisation — critiqué par certains comme stigmatisant les communautés musulmanes.</em></td></tr>
+    <tr><td>white flight</td><td>fuite des blancs</td><td><em>Phénomène de départ des populations blanches des quartiers à forte immigration. Terme controversé.</em></td></tr>
+    <tr><td>institutional racism</td><td>racisme institutionnel</td><td><em>Terme du rapport Macpherson (1999) sur le meurtre de Stephen Lawrence — racisme ancré dans les pratiques des institutions.</em></td></tr>
+  </table>
+
+  <div class="warn-box">
+    <span class="tip-icon">⚠️</span>
+    <div><strong>À ne pas confondre :</strong><br>
+    <em>asylum seeker</em> (demandeur d'asile — en attente de décision) ≠ <em>refugee</em> (réfugié reconnu) ≠ <em>economic migrant</em> (migrant économique)<br>
+    <em>multiculturalism</em> (modèle de coexistence des cultures) ≠ <em>integration</em> (participation à la société d'accueil) ≠ <em>assimilation</em> (abandon de la culture d'origine)</div>
+  </div>
+
+  <hr class="divider">
+  <div class="exercise-block">
+    <div class="exercise-header"><span class="step-badge">QCM</span><h4>Immigration et multiculturalisme</h4></div>
+    <div class="exercise-body">
+      <div id="ex-immigration"></div>
+      <div class="btn-group"><button class="btn btn-primary" onclick="checkEx('immigration')">Vérifier</button><button class="btn btn-ghost" onclick="resetEx('immigration')">Recommencer</button></div>
+      <div class="score-block" id="score-immigration"></div>
+    </div>
+  </div>
+  <div class="module-nav">
+    <button class="btn btn-ghost" onclick="showMod('classes',document.querySelectorAll('.module-tab')[0])">← Classes sociales</button>
+    <button class="btn btn-primary" onclick="showMod('nhs',document.querySelectorAll('.module-tab')[2])">Suivant : NHS →</button>
+  </div>
+</div>
+
+<!-- ═══ MODULE 3 — NHS & ÉTAT-PROVIDENCE ═════════════════ -->
+<div id="mod-nhs" class="module-panel">
+  <div class="section-header">
+    <div class="eyebrow">Module 3 — Le modèle social britannique</div>
+    <h2>Le NHS et l'État-providence britannique</h2>
+    <p>Le NHS (National Health Service) est l'institution la plus aimée des Britanniques — et l'une des plus débattues. Créé en 1948, il incarne le modèle social d'après-guerre aujourd'hui sous pression.</p>
+  </div>
+
+  <div class="stat-grid">
+    <div class="stat-card"><div class="sc-num">1948</div><div class="sc-label">Création du NHS par le gouvernement Attlee — ministre Aneurin Bevan</div></div>
+    <div class="stat-card"><div class="sc-num">£180Md</div><div class="sc-label">Budget annuel du NHS en 2024 — ~10% du PIB britannique</div></div>
+    <div class="stat-card"><div class="sc-num">1,5M</div><div class="sc-label">Employés du NHS — premier employeur d'Europe</div></div>
+    <div class="stat-card"><div class="sc-num">7,8M</div><div class="sc-label">Personnes en liste d'attente pour une opération au NHS (2024)</div></div>
+  </div>
+
+  <h3 class="sub-title">Le NHS — principe, crise et débats</h3>
+  <div class="inst-grid">
+    <div class="inst-card">
+      <div class="ic-head" style="background:var(--blue)">Le principe fondateur<div class="ic-title">"Free at the point of use"</div></div>
+      <div class="ic-body">
+        Le NHS est financé par l'impôt et gratuit au point d'utilisation — quel que soit le revenu ou le statut social du patient. <em>"From the cradle to the grave"</em> — de la naissance à la mort.<br><br>
+        Aneurin Bevan, ministre gallois du gouvernement Attlee, l'a fondé en 1948 contre l'opposition acharnée du British Medical Association.
+        <div class="ic-vocab">NHS · free at the point of use · universal healthcare · Aneurin Bevan · Attlee · welfare state · taxation · means-tested</div>
+      </div>
+    </div>
+    <div class="inst-card">
+      <div class="ic-head" style="background:var(--accent)">La crise du NHS<div class="ic-title">Sous-financement & listes d'attente</div></div>
+      <div class="ic-body">
+        Le NHS est en crise structurelle depuis les années d'austérité (2010-2019). <strong>7,8 millions</strong> de patients en liste d'attente en 2024. Pénurie de médecins, d'infirmières et de lits.<br><br>
+        Grèves des médecins et infirmières (2022-2024) — les plus longues de l'histoire du NHS. Salaires jugés insuffisants face au coût de la vie.
+        <div class="ic-vocab">waiting list · underfunding · austerity · NHS strike · staff shortage · burnout · private sector · PFI</div>
+      </div>
+    </div>
+    <div class="inst-card">
+      <div class="ic-head" style="background:var(--green)">L'État-providence<div class="ic-title">Beveridge Report (1942)</div></div>
+      <div class="ic-body">
+        Le rapport Beveridge (1942) a identifié les <strong>"5 géants"</strong> à combattre : Want (pauvreté), Disease (maladie), Ignorance (ignorance), Squalor (insalubrité), Idleness (chômage). Il a posé les bases de l'État-providence britannique.<br><br>
+        L'État-providence comprend : le NHS, l'allocation chômage (<em>jobseeker's allowance</em>), les aides au logement, les retraites, les allocations familiales.
+        <div class="ic-vocab">welfare state · Beveridge Report · five giants · universal credit · jobseeker's allowance · housing benefit · pension · benefits</div>
+      </div>
+    </div>
+    <div class="inst-card">
+      <div class="ic-head" style="background:var(--purple)">Le débat privatisation<div class="ic-title">Public vs Private</div></div>
+      <div class="ic-body">
+        La privatisation rampante du NHS est un sujet de controverse majeure. Les gouvernements successifs ont introduit des éléments de marché (<em>internal market</em>, PFI) et externalisé certains services.<br><br>
+        Le Brexit a aussi fragilisé le NHS — qui dépendait massivement de personnels de santé européens. Environ 170 000 travailleurs de santé de l'UE travaillent au NHS.
+        <div class="ic-vocab">privatisation · internal market · PFI · outsourcing · private patient · NHS trust · foundation trust · NHS vs private</div>
+      </div>
+    </div>
+  </div>
+
+  <table class="vocab-table">
+    <tr><th>Terme anglais</th><th>Traduction</th><th>Contexte / nuance</th></tr>
+    <tr><td>free at the point of use</td><td>gratuit au point d'utilisation</td><td><em>Le principe cardinal du NHS — les soins sont gratuits au moment où on les reçoit, quel que soit le revenu.</em></td></tr>
+    <tr><td>means-tested</td><td>soumis à conditions de ressources</td><td><em>Par opposition à "universal" — une prestation means-tested n'est accordée qu'en dessous d'un certain revenu.</em></td></tr>
+    <tr><td>universal credit</td><td>crédit universel</td><td><em>Prestation sociale introduite par les Conservateurs pour fusionner 6 allocations distinctes — très critiquée pour ses délais et ses montants.</em></td></tr>
+    <tr><td>the five giants</td><td>les cinq géants</td><td><em>Les cinq fléaux identifiés par Beveridge (1942) : pauvreté, maladie, ignorance, insalubrité, chômage.</em></td></tr>
+    <tr><td>a waiting list</td><td>une liste d'attente</td><td><em>7,8 millions de patients en attente d'une opération ou d'un rendez-vous spécialisé au NHS en 2024 — crise majeure.</em></td></tr>
+    <tr><td>PFI</td><td>Private Finance Initiative</td><td><em>Mécanisme de financement privé des infrastructures publiques — très critiqué car coûteux à long terme pour le contribuable.</em></td></tr>
+    <tr><td>austerity</td><td>austérité</td><td><em>Politique de réduction des dépenses publiques menée par Cameron (2010-2016) — a conduit à des coupes importantes dans le NHS et les services sociaux.</em></td></tr>
+  </table>
+
+  <hr class="divider">
+  <div class="exercise-block">
+    <div class="exercise-header"><span class="step-badge">QCM</span><h4>NHS et État-providence</h4></div>
+    <div class="exercise-body">
+      <div id="ex-nhs"></div>
+      <div class="btn-group"><button class="btn btn-primary" onclick="checkEx('nhs')">Vérifier</button><button class="btn btn-ghost" onclick="resetEx('nhs')">Recommencer</button></div>
+      <div class="score-block" id="score-nhs"></div>
+    </div>
+  </div>
+  <div class="module-nav">
+    <button class="btn btn-ghost" onclick="showMod('immigration',document.querySelectorAll('.module-tab')[1])">← Immigration</button>
+    <button class="btn btn-primary" onclick="showMod('medias',document.querySelectorAll('.module-tab')[3])">Suivant : Médias →</button>
+  </div>
+</div>
+
+<!-- ═══ MODULE 4 — MÉDIAS & CULTURE ══════════════════════ -->
+<div id="mod-medias" class="module-panel">
+  <div class="section-header">
+    <div class="eyebrow">Module 4 — Paysage médiatique</div>
+    <h2>Médias et culture populaire britanniques</h2>
+    <p>La BBC, la presse tabloïd, la télévision, la musique — le paysage médiatique britannique est à la fois une institution mondiale et un miroir des fractures sociales du pays.</p>
+  </div>
+
+  <h3 class="sub-title">Le paysage médiatique</h3>
+  <div class="inst-grid">
+    <div class="inst-card">
+      <div class="ic-head" style="background:var(--blue)">La BBC<div class="ic-title">Public service broadcasting</div></div>
+      <div class="ic-body">
+        La <strong>British Broadcasting Corporation</strong> est financée par la <em>licence fee</em> (~£169/an par foyer). Indépendante du gouvernement en théorie — mais sous pression politique constante.<br><br>
+        Rayonnement mondial : BBC World Service, BBC News, BBC Culture. La BBC est souvent présentée comme le <em>gold standard</em> du journalisme de service public — mais ses détracteurs (souvent conservateurs) l'accusent de biais à gauche.
+        <div class="ic-vocab">BBC · licence fee · public service broadcasting · BBC World Service · impartiality · charter renewal · Ofcom · bias</div>
+      </div>
+    </div>
+    <div class="inst-card">
+      <div class="ic-head" style="background:var(--accent)">La presse tabloïd<div class="ic-title">The Sun, Daily Mail, The Mirror</div></div>
+      <div class="ic-body">
+        La presse tabloïd britannique est parmi les plus influentes — et les plus agressives — au monde. <strong>The Sun</strong> (News Corp / Murdoch) et le <strong>Daily Mail</strong> ont joué un rôle central dans le vote Brexit et dans la montée du populisme.<br><br>
+        <em>Phone hacking scandal</em> (News of the World, 2011) — révélation par le Guardian. Fermeture du NoW. Rapport Leveson sur la liberté de la presse.
+        <div class="ic-vocab">tabloid · broadsheet · The Sun · Daily Mail · Murdoch · phone hacking · Leveson Inquiry · press freedom · fourth estate</div>
+      </div>
+    </div>
+    <div class="inst-card">
+      <div class="ic-head" style="background:var(--green)">La presse de qualité<div class="ic-title">The Guardian, The Times, FT</div></div>
+      <div class="ic-body">
+        <strong>The Guardian</strong> — progressiste, indépendant (Scott Trust). A révélé Snowden et le phone hacking. <strong>The Times</strong> (News Corp) — conservateur modéré. <strong>Financial Times</strong> — économique, pro-libre-échange.<br><br>
+        La presse de qualité britannique est en crise économique depuis la révolution numérique — paywalls, réductions d'effectifs, montée des pure players numériques.
+        <div class="ic-vocab">broadsheet · The Guardian · Scott Trust · The Times · Financial Times · paywall · investigative journalism · press freedom</div>
+      </div>
+    </div>
+    <div class="inst-card">
+      <div class="ic-head" style="background:var(--purple)">La télévision<div class="ic-title">BBC, ITV, Channel 4, Sky</div></div>
+      <div class="ic-body">
+        La télévision britannique a produit certains des formats les plus influents au monde. <strong>ITV</strong> (chaîne commerciale historique) et <strong>Channel 4</strong> (publique, financée par la pub, mandat de diversité). <strong>Sky</strong> (News Corp) et les plateformes de streaming ont transformé les usages.<br><br>
+        Débat sur la privatisation de Channel 4 — rejeté par le gouvernement Sunak en 2023.
+        <div class="ic-vocab">ITV · Channel 4 · Sky · streaming · Netflix · public service broadcasting · Ofcom · media ownership · concentration</div>
+      </div>
+    </div>
+    <div class="inst-card">
+      <div class="ic-head" style="background:var(--orange)">La culture populaire<div class="ic-title">Music, Football, Fashion</div></div>
+      <div class="ic-body">
+        Le Royaume-Uni a exercé une influence culturelle mondiale disproportionnée : <strong>Beatles, Rolling Stones, Bowie, Punk, Britpop, Grime</strong>. La musique britannique est un vecteur de soft power majeur.<br><br>
+        Le <strong>football</strong> a été inventé en Angleterre — la Premier League est la ligue la plus regardée au monde. La <strong>mode</strong> (London Fashion Week) et le <strong>design</strong> (Dyson, Burberry) complètent ce rayonnement culturel.
+        <div class="ic-vocab">soft power · Premier League · London Fashion Week · Britpop · Grime · creative industries · cultural exports · Cool Britannia</div>
+      </div>
+    </div>
+    <div class="inst-card">
+      <div class="ic-head" style="background:var(--teal)">Réseaux sociaux & désinformation<div class="ic-title">Online Safety Act (2023)</div></div>
+      <div class="ic-body">
+        Le Royaume-Uni a adopté l'<strong>Online Safety Act</strong> (2023) — législation ambitieuse visant à réguler les plateformes en ligne et à protéger les utilisateurs, notamment les mineurs.<br><br>
+        Les émeutes de l'été 2024 ont révélé comment la désinformation sur les réseaux sociaux — notamment X (ex-Twitter) — pouvait amplifier et organiser des violences. Tensions autour de la liberté d'expression en ligne.
+        <div class="ic-vocab">Online Safety Act · disinformation · social media · platform regulation · Ofcom · hate speech · online harms · free speech</div>
+      </div>
+    </div>
+  </div>
+
+  <table class="vocab-table">
+    <tr><th>Terme anglais</th><th>Traduction</th><th>Contexte / nuance</th></tr>
+    <tr><td>the licence fee</td><td>la redevance audiovisuelle</td><td><em>~£169 par an et par foyer — finance la BBC. Très controversée, notamment chez les conservateurs qui voudraient la supprimer.</em></td></tr>
+    <tr><td>public service broadcasting</td><td>audiovisuel public / service public de l'audiovisuel</td><td><em>Modèle basé sur une mission de service public : informer, éduquer, divertir — sans dépendre de la publicité ou de l'État.</em></td></tr>
+    <tr><td>impartiality</td><td>impartialité</td><td><em>Obligation légale de la BBC et d'Ofcom — les médias audiovisuels doivent présenter les points de vue de façon équilibrée.</em></td></tr>
+    <tr><td>a tabloid</td><td>un tabloïd</td><td><em>Format compact, style sensationnaliste, audience populaire. The Sun, Daily Mail, Daily Express. À distinguer des "broadsheets" (presse de qualité).</em></td></tr>
+    <tr><td>a broadsheet</td><td>un journal de qualité / grand format</td><td><em>The Guardian, The Times, The Independent, Financial Times. Terme devenu conventionnel même si certains ont réduit leur format.</em></td></tr>
+    <tr><td>the Leveson Inquiry</td><td>l'enquête Leveson</td><td><em>Enquête publique (2011-2012) sur les pratiques de la presse britannique après le scandale des écoutes téléphoniques (News of the World).</em></td></tr>
+    <tr><td>Cool Britannia</td><td>Cool Britannia</td><td><em>Expression des années Blair (1997-2001) désignant le renouveau culturel britannique — Britpop, Blur, Oasis, Young British Artists (Damien Hirst).</em></td></tr>
+  </table>
+
+  <hr class="divider">
+  <div class="exercise-block">
+    <div class="exercise-header"><span class="step-badge">QCM</span><h4>Médias et culture populaire britanniques</h4></div>
+    <div class="exercise-body">
+      <div id="ex-medias"></div>
+      <div class="btn-group"><button class="btn btn-primary" onclick="checkEx('medias')">Vérifier</button><button class="btn btn-ghost" onclick="resetEx('medias')">Recommencer</button></div>
+      <div class="score-block" id="score-medias"></div>
+    </div>
+  </div>
+  <div class="module-nav">
+    <button class="btn btn-ghost" onclick="showMod('nhs',document.querySelectorAll('.module-tab')[2])">← NHS</button>
+    <span></span>
+  </div>
+</div>
+</div>
+
+<script>
+const DATA = {
+  classes:[
+    {q:"Quel pourcentage d'élèves britanniques fréquentent les écoles privées (independent schools) ?",opts:["3%","7%","15%","25%"],ans:1},
+    {q:"Qu'est-ce qu'une 'public school' au Royaume-Uni ?",opts:["Une école publique gratuite","Une grande école privée d'élite (Eton, Harrow…)","Une école mixte publique-privée","Une école spécialisée pour enfants handicapés"],ans:1},
+    {q:"Le 'class ceiling' désigne :",opts:["Le plafond de verre lié au genre","Les barrières invisibles liées à la classe sociale","La limite de places dans les universités","Le plafond de revenus pour les aides sociales"],ans:1},
+    {q:"La désindustrialisation des années Thatcher a particulièrement touché :",opts:["Les services financiers de la City","Les communautés minières et sidérurgiques du Nord","L'agriculture du Sud-Est","Le secteur technologique"],ans:1},
+    {q:"Le 'postcode lottery' désigne :",opts:["Une loterie nationale","Le fait que la qualité des services publics varie selon le lieu de résidence","Un système de bourses scolaires","La distribution aléatoire des logements sociaux"],ans:1},
+    {q:"Le Royaume-Uni a l'une des mobilités sociales :",opts:["Les plus élevées de l'OCDE","Les plus faibles de l'OCDE","Dans la moyenne de l'OCDE","Identiques à celles de la France"],ans:1},
+    {q:"Un 'zero-hours contract' est :",opts:["Un contrat à durée indéterminée","Un contrat ne garantissant aucun minimum d'heures de travail","Un contrat pour travailleurs étrangers","Un contrat de stage non rémunéré"],ans:1},
+    {q:"Le 'North-South divide' désigne :",opts:["La frontière entre Angleterre et Écosse","Les inégalités économiques entre le Nord et le Sud de l'Angleterre","La division politique entre travaillistes du Nord et conservateurs du Sud","Le mur d'Hadrien"],ans:1},
+  ],
+  immigration:[
+    {q:"La génération Windrush désigne :",opts:["Les soldats britanniques de la Seconde Guerre mondiale","Les immigrants caribéens invités à s'installer au RU après 1948","Les réfugiés afghans arrivés en 2021","Les travailleurs européens venus après 2004"],ans:1},
+    {q:"Le 'Windrush Scandal' (2018) concernait :",opts:["Des réfugiés syriens expulsés","Des citoyens britanniques de la génération Windrush menacés d'expulsion illégale par le Home Office","Une fraude aux allocations","Des immigrants illégaux traversant la Manche"],ans:1},
+    {q:"La 'hostile environment policy' a été initiée par :",opts:["Boris Johnson","Nigel Farage","Theresa May lorsqu'elle était Home Secretary","David Blunkett"],ans:2},
+    {q:"Depuis le Brexit (2021), l'immigration au Royaume-Uni :",opts:["A fortement diminué","A atteint des niveaux record — mais provenant désormais de pays tiers","Est restée stable","A été entièrement stoppée"],ans:1},
+    {q:"Les 'small boats' désignent :",opts:["Les bateaux de pêche britanniques","Les traversées clandestines de la Manche en petites embarcations","Les navires militaires patrouillant en mer du Nord","Les bateaux de migrants en Méditerranée"],ans:1},
+    {q:"Cameron a déclaré le multiculturalisme un 'échec' en :",opts:["2005","2008","2011","2016"],ans:2},
+    {q:"Le rapport Macpherson (1999) a introduit le concept de :",opts:["Multiculturalisme institutionnel","Racisme institutionnel (institutional racism)","Hostile environment","Community cohesion"],ans:1},
+    {q:"L'élargissement de l'UE à l'Est (2004) a conduit à une immigration massive vers le RU depuis :",opts:["La France et l'Allemagne","La Pologne, la Roumanie et la Bulgarie notamment","L'Espagne et l'Italie","La Grèce et le Portugal"],ans:1},
+  ],
+  nhs:[
+    {q:"Le NHS a été fondé en :",opts:["1942","1945","1948","1951"],ans:2},
+    {q:"Qui a fondé le NHS ?",opts:["Clement Attlee","William Beveridge","Aneurin Bevan","Ernest Bevin"],ans:2},
+    {q:"Le principe fondateur du NHS est :",opts:["Soins gratuits uniquement pour les plus pauvres","Soins gratuits au point d'utilisation pour tous","Soins à prix réduit pour les travailleurs","Assurance maladie obligatoire"],ans:1},
+    {q:"Le rapport Beveridge (1942) identifiait combien de 'géants' à combattre ?",opts:["3","4","5","7"],ans:2},
+    {q:"Parmi les 'five giants' de Beveridge, lequel ne fait PAS partie de la liste ?",opts:["Want (pauvreté)","Disease (maladie)","Crime (criminalité)","Ignorance (ignorance)"],ans:2},
+    {q:"Combien de personnes étaient en liste d'attente au NHS en 2024 ?",opts:["1,5 million","3,2 millions","5 millions","7,8 millions"],ans:3},
+    {q:"'Means-tested' signifie :",opts:["Universel — pour tous","Soumis à conditions de ressources","Testé médicalement","Garanti par l'État"],ans:1},
+    {q:"Le 'Universal Credit' est :",opts:["Un revenu universel de base","Une prestation fusionnant 6 allocations distinctes — critiquée pour ses délais","Le nom de l'assurance maladie","Une allocation logement"],ans:1},
+  ],
+  medias:[
+    {q:"La BBC est financée par :",opts:["La publicité","Les abonnements des téléspectateurs","La licence fee (redevance) payée par chaque foyer","Une subvention de l'État"],ans:2},
+    {q:"Quel quotidien a révélé le scandale des écoutes téléphoniques (phone hacking) ?",opts:["The Sun","The Times","The Guardian","The Daily Mail"],ans:2},
+    {q:"The Sun appartient au groupe :",opts:["Groupe Pearson","News Corp de Rupert Murdoch","Scott Trust","Groupe Bauer"],ans:1},
+    {q:"L'enquête Leveson (2011-2012) portait sur :",opts:["La régulation d'Internet","Les pratiques de la presse britannique après le phone hacking","La concentration des médias","Les fake news"],ans:1},
+    {q:"Le terme 'Cool Britannia' est associé à :",opts:["L'ère Thatcher (années 1980)","La période Blair et le renouveau culturel britannique (fin des années 1990)","Les Jeux olympiques de Londres (2012)","Le couronnement de Charles III (2023)"],ans:1},
+    {q:"L'Online Safety Act a été adopté en :",opts:["2020","2021","2023","2024"],ans:2},
+    {q:"Channel 4 est :",opts:["Une chaîne privée commerciale","Une chaîne publique financée par la publicité avec un mandat de diversité","Une filiale de la BBC","Une chaîne d'information en continu"],ans:1},
+    {q:"'Impartiality' est une obligation légale pour :",opts:["Tous les médias britanniques","Uniquement la BBC","La BBC et les chaînes audiovisuelles régulées par Ofcom","Uniquement la presse écrite"],ans:2},
+  ]
+};
+
+function showMod(mod,triggerEl){
+  document.querySelectorAll('.module-panel').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('.module-tab').forEach(t=>t.classList.remove('active'));
+  document.querySelectorAll('.nav-link').forEach(l=>l.classList.remove('active'));
+  document.getElementById('mod-'+mod).classList.add('active');
+  if(triggerEl) triggerEl.classList.add('active');
+  return false;
+}
+function renderEx(mod){
+  const c=document.getElementById('ex-'+mod);
+  if(c.dataset.rendered) return; c.dataset.rendered='1';
+  c.innerHTML=DATA[mod].map((item,i)=>`
+    <div class="quiz-item"><div class="q-num">Question ${i+1}</div><div class="q-text">${item.q}</div>
+    <div class="mcq-options">${item.opts.map((o,j)=>`<label class="mcq-opt" data-q="${mod}-${i}" data-opt="${j}" onclick="selectMcq(this)"><span>${o}</span></label>`).join('')}</div>
+    <div class="feedback" id="fb-${mod}-${i}"></div></div>`).join('');
+}
+function selectMcq(el){document.querySelectorAll(`[data-q="${el.dataset.q}"]`).forEach(o=>o.classList.remove('selected'));el.classList.add('selected')}
+function checkEx(mod){
+  const items=DATA[mod]; let correct=0;
+  items.forEach((item,i)=>{
+    const opts=document.querySelectorAll(`[data-q="${mod}-${i}"]`);
+    const fb=document.getElementById('fb-'+mod+'-'+i);
+    let chosen=null; opts.forEach(o=>{if(o.classList.contains('selected')) chosen=parseInt(o.dataset.opt)});
+    opts.forEach(o=>o.classList.remove('correct','incorrect'));
+    if(chosen===null){fb.className='feedback show ko';fb.innerHTML='Sélectionne une réponse.';return}
+    if(chosen===item.ans){opts[chosen].classList.add('correct');fb.className='feedback show ok';fb.innerHTML='✓ Correct !';correct++}
+    else{opts[chosen].classList.add('incorrect');opts[item.ans].classList.add('correct');fb.className='feedback show ko';fb.innerHTML=`✗ Réponse : <span class="al">${item.opts[item.ans]}</span>`}
+  });
+  const s=document.getElementById('score-'+mod);
+  const pct=Math.round(correct/items.length*100);
+  const msg=pct>=80?'🎉 Excellent !':pct>=60?'👍 Pas mal !':'💪 Relis le cours.';
+  s.className='score-block show';s.innerHTML=`<div class="score-number">${correct}/${items.length}</div><div class="score-label">${pct}%</div><div class="score-msg">${msg}</div>`;
+}
+function resetEx(mod){const c=document.getElementById('ex-'+mod);c.dataset.rendered='';renderEx(mod);document.getElementById('score-'+mod).className='score-block'}
+window.onload=function(){['classes','immigration','nhs','medias'].forEach(m=>renderEx(m))};
+</script>
+</body>
+</html>
